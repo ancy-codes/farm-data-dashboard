@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm Data Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>👩‍🌾 Our Voice, Our Rights</h1>
+
+  <!-- Language selection -->
+  <select id="language">
+    <option value="en">English</option>
+    <option value="ta">Tamil</option>
+    <option value="hi">Hindi</option>
+  </select>
+
+  <br>
+
+  <!-- District input -->
+  <input type="text" id="district" placeholder="Enter District">
+  <button onclick="loadData()">Load Data</button>
+
+  <!-- Output display -->
+  <div id="output">Data will appear here...</div>
+
+  <!-- Chart canvas -->
+  <canvas id="myChart" width="400" height="200"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
